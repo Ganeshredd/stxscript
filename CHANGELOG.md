@@ -23,6 +23,7 @@ describes the project as it stands.
 
 ### Fixed
 
+- `stxscript test --json` now emits the existing JSON report and preserves pass/fail exit status (#65).
 - Trait methods must return a `Response`; a missing or non-response return
   type is a compile error instead of emitting `bool` or invalid Clarity (#79).
 - `stxscript fmt` changes whitespace only and refuses unsafe rewrites (#42).
